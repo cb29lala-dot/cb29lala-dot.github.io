@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alejandra Capera | Hoja de Vida — Ingeniería de Sistemas</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              900: '#0F172A',
+              800: '#1E293B',
+            },
+            teal: {
+              600: '#0D9488',
+              700: '#0F766E',
+            },
+            amber: {
+              500: '#F59E0B',
+              600: '#D97706',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    @media print {
+      body {
+        background-color: #ffffff !important;
+        color: #0f172a !important;
+        font-size: 10.5pt;
+      }
+      header, .no-print, #filterBar, #contactFormSection, #projectModal, footer {
+        display: none !important;
+      }
+      section {
+        padding-top: 0.75rem !important;
+        padding-bottom: 0.75rem !important;
+        page-break-inside: avoid;
+      }
+      .shadow-sm, .shadow-md, .shadow-xl {
+        box-shadow: none !important;
+      }
+      main {
+        padding-top: 0 !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-[#F8FAFC] text-slate-800 font-sans antialiased selection:bg-teal-600 selection:text-white overflow-x-hidden">
+
+  <!-- Barra de navegación ejecutiva -->
+  <header class="fixed top-0 inset-x-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#perfil" class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-xl bg-navy-900 text-white flex items-center justify-center font-display font-bold text-sm">
+          AC
+        </div>
+        <div>
+          <span class="font-display font-bold text-sm sm:text-base text-navy-900 block leading-none">Alejandra Capera</span>
+          <span class="text-[11px] font-medium text-teal-600">Ingeniería de Sistemas • Pasantía</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-5 text-xs font-semibold text-slate-600">
+        <a href="#perfil" class="hover:text-navy-900 transition-colors">Perfil</a>
+        <a href="#proyectos" class="hover:text-navy-900 transition-colors">Proyectos (6)</a>
+        <a href="#trayectoria" class="hover:text-navy-900 transition-colors">Experiencia & Stack</a>
+        <a href="#contacto" class="hover:text-navy-900 transition-colors">Contacto</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <button type="button" onclick="window.print()" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-navy-900 hover:bg-navy-800 text-white text-xs font-semibold transition-colors">
+          <i class="fa-solid fa-file-pdf text-amber-500"></i>
+          <span>Guardar PDF</span>
+        </button>
+        <button id="mobileMenuBtn" type="button" aria-label="Menú" class="md:hidden p-2 rounded-xl border border-slate-200 text-navy-900">
+          <i class="fa-solid fa-bars text-sm"></i>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="hidden md:hidden bg-white border-b border-slate-200 px-5 py-3 space-y-2 text-xs font-semibold text-slate-700">
+      <a href="#perfil" class="block py-1.5 mobile-link">Perfil</a>
+      <a href="#proyectos" class="block py-1.5 mobile-link">Proyectos (6)</a>
+      <a href="#trayectoria" class="block py-1.5 mobile-link">Experiencia & Stack</a>
+      <a href="#contacto" class="block py-1.5 text-teal-600 mobile-link">Contacto</a>
+    </div>
+  </header>
+
+  <main class="pt-20 pb-10">
+
+    <!-- Perfil breve para pasantía -->
+    <section id="perfil" class="py-5 sm:py-8">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6">
+        <div class="bg-white rounded-3xl border border-slate-200 shadow-sm p-6 sm:p-8 relative overflow-hidden">
+          <div class="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-navy-900 via-teal-600 to-amber-500"></div>
+
+          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+            <div class="space-y-3 max-w-2xl">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="px-3 py-1 rounded-full bg-teal-50 border border-teal-200 text-teal-700 text-[11px] font-semibold">
+                  Disponible para pasantía • Bogotá, Colombia
+                </span>
+                <span class="px-3 py-1 rounded-full bg-slate-100 text-slate-700 text-[11px] font-medium">
+                  Ingeniería de Sistemas
+                </span>
+              </div>
+
+              <h1 class="font-display text-2xl sm:text-3xl font-extrabold text-navy-900">
+                Alejandra Capera
+              </h1>
+
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Estudiante de <strong class="text-navy-900">Ingeniería de Sistemas</strong> y tecnólogo en curso (<strong class="text-navy-900">4.º ciclo / semestre</strong>) en búsqueda de <strong class="text-navy-900">pasantía / práctica en sistemas</strong>, con intereses en <strong class="text-navy-900">desarrollo web, bases de datos, arquitectura cloud o diseño UI/UX</strong>. Integro modelado relacional, lógica en Java, fundamentos de sistemas operativos y <strong class="text-navy-900">certificación en Linux</strong> con desarrollo (<strong class="text-navy-900">HTML5, JS</strong>), prototipado en <strong class="text-navy-900">Canva</strong>, visores <strong class="text-navy-900">360°</strong>, metodología ágil <strong class="text-navy-900">SCRUM</strong> y apoyo de IA (<strong class="text-navy-900">Manus</strong>). Me caracterizo por ser una persona responsable, comprometida y con disposición para el aprendizaje continuo.
+              </p>
+            </div>
+
+            <div class="bg-slate-50 rounded-2xl border border-slate-200 p-4 sm:p-5 lg:w-72 shrink-0 space-y-2.5 text-xs">
+              <div class="flex items-center justify-between">
+                <span class="text-slate-500">Modalidad:</span>
+                <span class="font-semibold text-navy-900">Presencial / Híbrido / Remoto</span>
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="text-slate-500">Avance:</span>
+                <span class="font-semibold text-navy-900">4.º ciclo / semestre</span>
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="text-slate-500">Certificación:</span>
+                <span class="font-semibold text-teal-700">Linux (Certificado)</span>
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="text-slate-500">Marco ágil:</span>
+                <span class="font-semibold text-navy-900">SCRUM</span>
+              </div>
+              <button type="button" onclick="copyContactEmail()" class="w-full mt-2 py-2 px-3 rounded-xl bg-white hover:bg-slate-100 border border-slate-300 text-navy-900 font-semibold flex items-center justify-center gap-1.5 transition-colors no-print">
+                <i class="fa-regular fa-copy text-teal-600"></i>
+                <span id="copyBtnText">Copiar datos de contacto</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proyectos (6 trabajos seleccionados) -->
+    <section id="proyectos" class="py-5 sm:py-8">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-widest text-teal-600">Portafolio</span>
+            <h2 class="font-display text-xl sm:text-2xl font-extrabold text-navy-900 mt-0.5">
+              Proyectos y Trabajos Realizados
+            </h2>
+          </div>
+
+          <div id="filterBar" class="flex flex-wrap gap-1.5 no-print">
+            <button type="button" data-filter="all" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-navy-900 text-white transition-colors">
+              Todos (6)
+            </button>
+            <button type="button" data-filter="web-ui" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-white text-slate-700 border border-slate-200 hover:border-teal-600 transition-colors">
+              Web & 360°
+            </button>
+            <button type="button" data-filter="ing-db" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-white text-slate-700 border border-slate-200 hover:border-teal-600 transition-colors">
+              BD & Cloud OS
+            </button>
+            <button type="button" data-filter="branding" class="filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-white text-slate-700 border border-slate-200 hover:border-teal-600 transition-colors">
+              Branding
+            </button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+
+          <!-- 1. Global Pardo -->
+          <article data-category="web-ui" class="project-card bg-white rounded-2xl border border-slate-200 p-5 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between text-[11px] mb-2">
+                <span class="font-semibold text-teal-700 bg-teal-50 px-2.5 py-0.5 rounded-full">E-Commerce & UI</span>
+                <span class="font-mono text-slate-400">01</span>
+              </div>
+              <h3 class="font-display text-base font-bold text-navy-900">Plataforma Web Global Pardo</h3>
+              <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                Catálogo web responsivo estructurado en <strong>7 categorías</strong> (Gorras, Bolsos, Gafas, Relojes, Joyas, Belleza y Promos), prototipado en Canva y llevado a HTML/JS con Manus bajo el lema <em>“El estilo no se pide, se impone”</em>.
+              </p>
+            </div>
+            <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+              <a href="https://globalpardo-sz2ky3hu.manus.space" target="_blank" rel="noopener noreferrer" class="font-bold text-teal-600 hover:text-teal-700 inline-flex items-center gap-1">
+                <span>Ver sitio en vivo</span>
+                <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+              </a>
+              <button type="button" onclick="openProjectDetail('globalpardo')" class="font-semibold text-navy-900 hover:text-teal-600 no-print">Detalles</button>
+            </div>
+          </article>
+
+          <!-- 2. Visor Interactivo 360° de Producto (Billetera COACH & Accesorios) -->
+          <article data-category="web-ui" class="project-card bg-white rounded-2xl border border-slate-200 p-5 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between text-[11px] mb-2">
+                <span class="font-semibold text-teal-700 bg-teal-50 px-2.5 py-0.5 rounded-full">Visualización 360°</span>
+                <span id="miniAngleLabel" class="font-mono text-amber-600 font-semibold">0° • Exterior</span>
+              </div>
+              <h3 class="font-display text-base font-bold text-navy-900">Visor Interactivo 360° de Producto (COACH & Accesorios)</h3>
+              <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">
+                Visor multi-ángulo con proyección equirectangular, rotación táctil/mouse y cambio dinámico entre vistas exterior e interior.
+              </p>
+
+              <!-- Mini-demo interactiva 0° a 360° -->
+              <div class="mt-3 rounded-xl bg-slate-900 p-3 text-white no-print">
+                <div id="mini360Stage" class="h-24 rounded-lg bg-slate-800/90 flex items-center justify-center cursor-grab active:cursor-grabbing select-none touch-none overflow-hidden">
+                  <div id="miniWalletObject" class="transition-transform duration-75">
+                    <svg viewBox="0 0 240 120" class="w-36 h-auto">
+                      <defs>
+                        <linearGradient id="coachGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                          <stop offset="0%" stop-color="#DC2626" />
+                          <stop offset="100%" stop-color="#450A0A" />
+                        </linearGradient>
+                      </defs>
+                      <rect x="20" y="15" width="200" height="90" rx="12" fill="url(#coachGrad)" stroke="#FCA5A5" stroke-opacity="0.35" />
+                      <g id="miniFrontView">
+                        <text x="120" y="65" text-anchor="middle" fill="#FDE68A" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="15" letter-spacing="3">COACH</text>
+                        <text x="120" y="79" text-anchor="middle" fill="#FBBF24" font-size="6" letter-spacing="2">360° VIEW</text>
+                      </g>
+                      <g id="miniBackView" opacity="0">
+                        <rect x="30" y="25" width="180" height="70" rx="6" fill="#3B070B" />
+                        <rect x="38" y="33" width="68" height="14" rx="2" fill="#7F1D1D" />
+                        <rect x="38" y="52" width="68" height="14" rx="2" fill="#991B1B" />
+                        <rect x="38" y="71" width="68" height="14" rx="2" fill="#7F1D1D" />
+                        <rect x="120" y="33" width="80" height="52" rx="4" fill="#580C12" stroke="#FBBF24" stroke-opacity="0.4" />
+                        <text x="160" y="62" text-anchor="middle" fill="#FDE68A" font-size="8" font-weight="bold">INTERIOR</text>
+                      </g>
+                    </svg>
+                  </div>
+                </div>
+                <input id="mini360Slider" type="range" min="0" max="360" value="0" aria-label="Rotar 360 grados" class="w-full mt-2 accent-teal-500 h-1.5 bg-slate-700 rounded-lg cursor-pointer" />
+              </div>
+            </div>
+            <div class="mt-3 pt-3 border-t border-slate-100 flex items-center justify-end text-xs">
+              <button type="button" onclick="openProjectDetail('coach360')" class="font-semibold text-navy-900 hover:text-teal-600 no-print">Detalles</button>
+            </div>
+          </article>
+
+          <!-- 3. Modelado de Bases de Datos Relacionales (DER) -->
+          <article data-category="ing-db" class="project-card bg-white rounded-2xl border border-slate-200 p-5 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between text-[11px] mb-2">
+                <span class="font-semibold text-navy-900 bg-slate-100 px-2.5 py-0.5 rounded-full">Bases de Datos</span>
+                <span class="font-mono text-slate-400">03</span>
+              </div>
+              <h3 class="font-display text-base font-bold text-navy-900">Modelado de Bases de Datos Relacionales (DER)</h3>
+              <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                Diseño y normalización DER para <strong>Campeonato Profesional de Fútbol</strong>, <strong>Sistema Bancario</strong>, <strong>Sistema Gubernamental</strong> y <strong>Gestión de Restaurantes</strong> en MySQL Workbench, Lucidchart, Draw.io, Visual Paradigm y Mermaid.
+              </p>
+            </div>
+            <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+              <span class="text-slate-400">4 modelos normalizados</span>
+              <button type="button" onclick="openProjectDetail('der')" class="font-semibold text-navy-900 hover:text-teal-600 no-print">Detalles</button>
+            </div>
+          </article>
+
+          <!-- 4. Cloud OS y Planificación de Procesos -->
+          <article data-category="ing-db" class="project-card bg-white rounded-2xl border border-slate-200 p-5 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between text-[11px] mb-2">
+                <span class="font-semibold text-navy-900 bg-slate-100 px-2.5 py-0.5 rounded-full">Sistemas & Cloud</span>
+                <span class="font-mono text-slate-400">04</span>
+              </div>
+              <h3 class="font-display text-base font-bold text-navy-900">Arquitectura Cloud OS y Planificación de Procesos</h3>
+              <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                Documentación técnica sobre escritorios en la nube (Cloud OS), comparativa de soluciones y análisis de algoritmos de planificación de CPU (<strong>FIFO/FCFS, SJF, DSRTF y Round Robin</strong>).
+              </p>
+            </div>
+            <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+              <span class="text-slate-400">Gestión de CPU & Cloud</span>
+              <button type="button" onclick="openProjectDetail('cloudos')" class="font-semibold text-navy-900 hover:text-teal-600 no-print">Detalles</button>
+            </div>
+          </article>
+
+          <!-- 5. Identidad Visual y Branding Comercial (AUREA & COSMETICS) -->
+          <article data-category="branding" class="project-card bg-white rounded-2xl border border-slate-200 p-5 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between text-[11px] mb-2">
+                <span class="font-semibold text-amber-800 bg-amber-50 px-2.5 py-0.5 rounded-full">Branding</span>
+                <span class="font-mono text-slate-400">05</span>
+              </div>
+              <h3 class="font-display text-base font-bold text-navy-900">Identidad Visual y Branding (AUREA & COSMETICS)</h3>
+              <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                Identidad de marca, piezas gráficas y fotografía comercial de producto para <strong>AUREA</strong> (bolsos originales), línea de <strong>cosméticos</strong> y campañas promocionales.
+              </p>
+            </div>
+            <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+              <span class="text-slate-400">Dirección visual</span>
+              <button type="button" onclick="openProjectDetail('branding')" class="font-semibold text-navy-900 hover:text-teal-600 no-print">Detalles</button>
+            </div>
+          </article>
+
+          <!-- 6. Emprendimiento Digital CB B (Creative Business) -->
+          <article data-category="web-ui branding" class="project-card bg-white rounded-2xl border border-slate-200 p-5 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between text-[11px] mb-2">
+                <span class="font-semibold text-teal-700 bg-teal-50 px-2.5 py-0.5 rounded-full">Emprendimiento</span>
+                <span class="font-mono text-slate-400">06</span>
+              </div>
+              <h3 class="font-display text-base font-bold text-navy-900">Emprendimiento Digital CB B (Creative Business)</h3>
+              <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                Iniciativa propia enfocada en prototipado UI, catálogos web y soluciones digitales para marcas y negocios locales integrando diseño y flujos con IA.
+              </p>
+            </div>
+            <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+              <span class="text-slate-400">Proyecto propio</span>
+              <button type="button" onclick="openProjectDetail('cbb')" class="font-semibold text-navy-900 hover:text-teal-600 no-print">Detalles</button>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Experiencia, Academia y Stack Técnico -->
+    <section id="trayectoria" class="py-5 sm:py-8">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+
+          <!-- Experiencia y Simposio -->
+          <div class="lg:col-span-7 bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-4">
+            <h2 class="font-display text-lg font-extrabold text-navy-900">Experiencia y Formación Académica</h2>
+
+            <div class="space-y-4 text-xs">
+              <div class="border-l-2 border-teal-600 pl-3.5">
+                <div class="flex items-center justify-between gap-2">
+                  <p class="font-bold text-navy-900">Desarrolladora Web & UI — CB B / Freelance</p>
+                  <span class="text-teal-700 font-semibold">Actualidad</span>
+                </div>
+                <p class="text-slate-600 mt-1">Sitios web responsivos (HTML5, JS), catálogos interactivos, visores 360°, branding, organización iterativa bajo SCRUM y flujos asistidos con IA.</p>
+              </div>
+
+              <div class="border-l-2 border-navy-900 pl-3.5">
+                <div class="flex items-center justify-between gap-2">
+                  <p class="font-bold text-navy-900">Asesora Operativa y Comercial — Luxe Beauty Boutique</p>
+                  <span class="text-slate-500 font-semibold">Certificada</span>
+                </div>
+                <p class="text-slate-600 mt-1">Atención al cliente, cumplimiento de metas comerciales, control de inventario y operación en punto de venta.</p>
+              </div>
+
+              <div class="border-l-2 border-amber-500 pl-3.5">
+                <div class="flex items-center justify-between gap-2">
+                  <p class="font-bold text-navy-900">Ingeniería de Sistemas & Tecnólogo en Curso (Universidad)</p>
+                  <span class="text-amber-700 font-semibold">4.º ciclo / semestre</span>
+                </div>
+                <p class="text-slate-600 mt-1">Actualmente en 4.º ciclo/semestre. Formación en bases de datos relacionales, lógica de programación, sistemas operativos, metodologías ágiles SCRUM y arquitecturas cloud, respaldada por certificado en Linux.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Stack Técnico -->
+          <div class="lg:col-span-5 bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-4">
+            <h2 class="font-display text-lg font-extrabold text-navy-900">Stack Técnico & Certificaciones</h2>
+
+            <div class="space-y-3 text-xs">
+              <div>
+                <p class="font-semibold text-navy-900 mb-1.5">Desarrollo, Agilidad & Lógica</p>
+                <div class="flex flex-wrap gap-1.5">
+                  <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 font-medium">HTML5</span>
+                  <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 font-medium">JavaScript</span>
+                  <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 font-medium">Java</span>
+                  <span class="px-2.5 py-1 rounded-lg bg-amber-50 border border-amber-200 text-amber-800 font-semibold">SCRUM</span>
+                  <span class="px-2.5 py-1 rounded-lg bg-teal-50 text-teal-700 font-medium">IA Manus</span>
+                </div>
+              </div>
+
+              <div>
+                <p class="font-semibold text-navy-900 mb-1.5">Sistemas, Linux & Datos</p>
+                <div class="flex flex-wrap gap-1.5">
+                  <span class="px-2.5 py-1 rounded-lg bg-teal-50 border border-teal-200 text-teal-800 font-semibold">Certificado Linux</span>
+                  <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 font-medium">DER / SQL</span>
+                  <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 font-medium">MySQL Workbench</span>
+                  <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 font-medium">Lucidchart / Draw.io</span>
+                  <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 font-medium">Cloud OS</span>
+                </div>
+              </div>
+
+              <div>
+                <p class="font-semibold text-navy-900 mb-1.5">UI & Visualización</p>
+                <div class="flex flex-wrap gap-1.5">
+                  <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 font-medium">Canva UI</span>
+                  <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 font-medium">Visores 360°</span>
+                  <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 font-medium">Branding</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="py-5 sm:py-8">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6">
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+          <span class="text-[11px] font-bold uppercase tracking-widest text-teal-600">Contacto</span>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-4 text-xs text-navy-900 font-medium">
+            <div class="flex items-center gap-3 p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+              <i class="fa-solid fa-envelope text-teal-600 text-sm"></i>
+              <div>
+                <span class="block text-[10px] uppercase tracking-wider text-slate-400 font-semibold">Correo electrónico</span>
+                <a href="mailto:cb29lala@gmsil.com" class="hover:text-teal-600 transition-colors break-all">cb29lala@gmsil.com</a>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-3 p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+              <i class="fa-solid fa-phone text-teal-600 text-sm"></i>
+              <div>
+                <span class="block text-[10px] uppercase tracking-wider text-slate-400 font-semibold">Celular / WhatsApp</span>
+                <a href="tel:+573009435466" class="hover:text-teal-600 transition-colors">+57 300 943 5466</a>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-3 p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+              <i class="fa-solid fa-location-dot text-amber-600 text-sm"></i>
+              <div>
+                <span class="block text-[10px] uppercase tracking-wider text-slate-400 font-semibold">Ubicación</span>
+                <span>Bogotá, Colombia</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="border-t border-slate-200 bg-white py-5 text-center text-xs text-slate-500">
+    Alejandra Capera • Ingeniería de Sistemas • Bogotá, Colombia
+  </footer>
+
+  <!-- Modal de detalles -->
+  <div id="projectModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-navy-900/70 backdrop-blur-sm">
+    <div class="relative w-full max-w-lg rounded-2xl bg-white border border-slate-200 p-6 shadow-xl">
+      <button type="button" id="closeModalBtn" aria-label="Cerrar" class="absolute top-4 right-4 w-8 h-8 rounded-lg bg-slate-100 hover:bg-slate-200 text-navy-900 flex items-center justify-center">
+        <i class="fa-solid fa-xmark text-xs"></i>
+      </button>
+      <div id="modalBody" class="space-y-3"></div>
+    </div>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Menú móvil
+      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      const mobileMenu = document.getElementById('mobileMenu');
+      mobileMenuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+      document.querySelectorAll('.mobile-link').forEach(l => l.addEventListener('click', () => mobileMenu.classList.add('hidden')));
+
+      // Filtros de proyectos
+      const filterBtns = document.querySelectorAll('.filter-btn');
+      const projectCards = document.querySelectorAll('.project-card');
+      filterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const selected = btn.getAttribute('data-filter');
+          filterBtns.forEach(b => {
+            b.className = 'filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-white text-slate-700 border border-slate-200 hover:border-teal-600 transition-colors';
+          });
+          btn.className = 'filter-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-navy-900 text-white transition-colors';
+
+          projectCards.forEach(card => {
+            const cats = card.getAttribute('data-category') || '';
+            card.classList.toggle('hidden', selected !== 'all' && !cats.includes(selected));
+          });
+        });
+      });
+
+      // Mini-demo 360°
+      const miniStage = document.getElementById('mini360Stage');
+      const miniSlider = document.getElementById('mini360Slider');
+      const miniAngleLabel = document.getElementById('miniAngleLabel');
+      const miniWalletObject = document.getElementById('miniWalletObject');
+      const miniFrontView = document.getElementById('miniFrontView');
+      const miniBackView = document.getElementById('miniBackView');
+
+      let currentDeg = 0;
+      let dragging = false;
+      let startX = 0;
+
+      function updateMini360(deg) {
+        const norm = ((Math.round(deg) % 360) + 360) % 360;
+        currentDeg = norm;
+        miniSlider.value = norm;
+        const isInterior = norm > 105 && norm < 255;
+        miniAngleLabel.textContent = `${norm}° • ${isInterior ? 'Interior' : 'Exterior'}`;
+        const rad = (norm * Math.PI) / 180;
+        const scaleX = Math.max(0.25, Math.abs(Math.cos(rad)));
+        miniWalletObject.style.transform = `scaleX(${scaleX})`;
+        miniFrontView.setAttribute('opacity', isInterior ? '0' : '1');
+        miniBackView.setAttribute('opacity', isInterior ? '1' : '0');
+      }
+
+      miniStage.addEventListener('mousedown', e => { dragging = true; startX = e.clientX; });
+      window.addEventListener('mousemove', e => {
+        if (!dragging) return;
+        updateMini360(currentDeg + (e.clientX - startX));
+        startX = e.clientX;
+      });
+      window.addEventListener('mouseup', () => { dragging = false; });
+
+      miniStage.addEventListener('touchstart', e => {
+        if (e.touches.length === 1) { dragging = true; startX = e.touches[0].clientX; }
+      }, { passive: true });
+      miniStage.addEventListener('touchmove', e => {
+        if (!dragging || e.touches.length !== 1) return;
+        updateMini360(currentDeg + (e.touches[0].clientX - startX) * 1.2);
+        startX = e.touches[0].clientX;
+      }, { passive: true });
+      miniStage.addEventListener('touchend', () => { dragging = false; });
+      miniSlider.addEventListener('input', e => updateMini360(Number(e.target.value)));
+
+      // Detalles en modal (6 proyectos)
+      const projectModal = document.getElementById('projectModal');
+      const modalBody = document.getElementById('modalBody');
+      const details = {
+        globalpardo: {
+          title: 'Plataforma Web Global Pardo',
+          desc: 'Catálogo web responsivo con 7 categorías (Gorras, Bolsos, Gafas, Relojes, Joyas, Belleza y Promos), diseño UI en Canva y desarrollo en HTML/JS con IA Manus.',
+          link: 'https://globalpardo-sz2ky3hu.manus.space'
+        },
+        coach360: {
+          title: 'Visor Interactivo 360° de Producto (COACH & Accesorios)',
+          desc: 'Visualización interactiva 360° con rotación por arrastre o control deslizable, proyección equirectangular y alternancia entre vista exterior e interior.'
+        },
+        der: {
+          title: 'Modelado de Bases de Datos Relacionales (DER)',
+          desc: 'Modelos ER normalizados para Campeonato Profesional de Fútbol, Sistema Bancario, Sistema Gubernamental y Gestión de Restaurantes usando MySQL Workbench, Lucidchart, Draw.io, Visual Paradigm y Mermaid.'
+        },
+        cloudos: {
+          title: 'Arquitectura Cloud OS y Planificación de Procesos',
+          desc: 'Estudio sobre escritorios en la nube (Cloud OS), comparativa de soluciones y modelado de algoritmos de planificación de CPU: FIFO/FCFS, SJF, DSRTF y Round Robin.'
+        },
+        branding: {
+          title: 'Identidad Visual y Branding (AUREA & COSMETICS)',
+          desc: 'Creación de identidad visual, piezas promocionales y fotografía comercial de producto para AUREA (bolsos originales) y línea de cosméticos.'
+        },
+        cbb: {
+          title: 'Emprendimiento Digital CB B (Creative Business)',
+          desc: 'Proyecto propio de diseño UI, catálogos web y soluciones digitales para marcas y negocios locales apoyado en flujos de trabajo con IA.'
+        }
+      };
+
+      window.openProjectDetail = function(key) {
+        const d = details[key];
+        if (!d) return;
+        modalBody.innerHTML = `
+          <h3 class="font-display text-lg font-bold text-navy-900">${d.title}</h3>
+          <p class="text-xs text-slate-600 leading-relaxed">${d.desc}</p>
+          ${d.link ? `<a href="${d.link}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-bold text-teal-600 hover:text-teal-700 pt-1">Abrir enlace <i class="fa-solid fa-arrow-up-right-from-square"></i></a>` : ''}
+        `;
+        projectModal.classList.remove('hidden');
+        projectModal.classList.add('flex');
+      };
+
+      const closeModal = () => {
+        projectModal.classList.add('hidden');
+        projectModal.classList.remove('flex');
+      };
+      document.getElementById('closeModalBtn').addEventListener('click', closeModal);
+      projectModal.addEventListener('click', e => { if (e.target === projectModal) closeModal(); });
+
+      // Copiar contacto
+      window.copyContactEmail = function() {
+        const text = 'Alejandra Capera | Ingeniería de Sistemas & Tecnólogo (4.º ciclo / semestre) | SCRUM | Certificado Linux | Bogotá, Colombia | Cel: 3009435466 | Correo: cb29lala@gmsil.com | https://globalpardo-sz2ky3hu.manus.space';
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        const label = document.getElementById('copyBtnText');
+        label.textContent = '¡Copiado!';
+        setTimeout(() => { label.textContent = 'Copiar datos de contacto'; }, 2000);
+      };
+    });
+  </script>
+</body>
+</html>
